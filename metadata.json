@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Explorando Mentes AI",
+  "description": "Asistente psicopedagógico inteligente basado en la metodología de Explorando Mentes. Ofrece chat sobre documentos educativos, generación de planes de trabajo y asistencia por voz.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
